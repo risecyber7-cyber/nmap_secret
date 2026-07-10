@@ -1,0 +1,22 @@
+Common Advanced Combinations
+nmap -sS -sV -O target
+
+Stealth scan + service version detection + OS detection.
+
+nmap -A -T4 target
+
+Aggressive scan with faster timing.
+
+nmap -p- -sV target
+
+Scan all TCP ports and detect service versions.
+
+nmap -sU --top-ports 100 target
+
+Scan the top 100 UDP ports.
+
+nmap -Pn -A target
+
+Aggressive scan without pinging the host first.
+
+nmap --script vuln -sV target
