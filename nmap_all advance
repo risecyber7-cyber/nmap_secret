@@ -1,0 +1,29 @@
+|Command                                      | Purpose                                    |
+|-------------------------------------------- | ------------------------------------------ |
+| nmap -sS 192.168.1.1                        | TCP SYN (Stealth) scan                     |
+| nmap -sT 192.168.1.1                        | TCP Connect scan                           |
+| nmap -sU 192.168.1.1                        | UDP port scan                              |
+| nmap -sN 192.168.1.1                        | NULL scan                                  |
+| nmap -sF 192.168.1.1                        | FIN scan                                   |
+| nmap -sX 192.168.1.1                        | XMAS scan                                  |
+| nmap -Pn 192.168.1.1                        | Skip host discovery (treat host as online) |
+| nmap -n 192.168.1.1                         | Disable DNS resolution                     |
+| nmap -R 192.168.1.1                         | Always perform DNS resolution              |
+| nmap -T4 192.168.1.1                        | Faster scan timing                         |
+| nmap -T5 192.168.1.1                        | Fastest (aggressive) timing                |
+| nmap --script default 192.168.1.1           | Run default NSE scripts                    |
+| nmap --script safe 192.168.1.1              | Run safe NSE scripts                       |
+| nmap --script discovery 192.168.1.1         | Run discovery scripts                      |
+| nmap --script vuln 192.168.1.1              | Run vulnerability detection scripts        |
+| nmap --script http-title 192.168.1.1        | Retrieve HTTP page titles                  |
+| nmap --script smb-os-discovery 192.168.1.1  | Detect SMB OS information                  |
+| nmap --traceroute 192.168.1.1               | Perform a traceroute                       |
+| nmap -oN scan.txt 192.168.1.1               | Save output in normal format               |
+| nmap -oX scan.xml 192.168.1.1               | Save output in XML format                  |
+| nmap -oG scan.gnmap 192.168.1.1             | Save output in grepable format             |
+| nmap -oA results 192.168.1.1                | Save output in all formats                 |
+| nmap -v 192.168.1.1                         | Verbose output                             |
+| nmap -vv 192.168.1.1                        | Very verbose output                        |
+| nmap --reason 192.168.1.1                   | Show why ports are in a given state        |
+| nmap --open 192.168.1.1                     | Show only open ports                       |
+| nmap -6 <IPv6-address>                      | Scan an IPv6 host                          |
