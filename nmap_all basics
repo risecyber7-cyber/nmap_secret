@@ -1,0 +1,16 @@
+|Command                            | Purpose                                                                                |
+|---------------------------------- | -------------------------------------------------------------------------------------- |
+| nmap 192.168.1.1                  | Scan a single host                                                                     |
+| nmap 192.168.1.0/24               | Scan an entire subnet                                                                  |
+| nmap scanme.nmap.org              | Scan a hostname                                                                        |
+| nmap -sn 192.168.1.0/24           | Discover live hosts only (Ping Scan)                                                   |
+| nmap -p 80 192.168.1.1            | Scan a specific port (80)                                                              |
+| nmap -p 22,80,443 192.168.1.1     | Scan multiple specific ports                                                           |
+| nmap -p 1-1000 192.168.1.1        | Scan a range of ports (1–1000)                                                         |
+| nmap -p- 192.168.1.1              | Scan all 65,535 TCP ports                                                              |
+| nmap --top-ports 100 192.168.1.1  | Scan the 100 most common ports                                                         |
+| nmap -F 192.168.1.1               | Perform a fast scan (top 100 ports)                                                    |
+| nmap -sV 192.168.1.1              | Detect service versions                                                                |
+| nmap -O 192.168.1.1               | Detect the operating system (OS)                                                       |
+| nmap -A 192.168.1.1               |Aggressive scan (OS detection, version detection, default scripts, and traceroute)      |
+ change the IP with target url or ip adress
